@@ -8,7 +8,7 @@ use Tests\BaseTestCase;
 
 class ParsingTest extends BaseTestCase
 {
-    protected KountService $service;
+    protected $service;
 
     protected function setUp(): void
     {
@@ -62,7 +62,7 @@ class ParsingTest extends BaseTestCase
         ], $overrides);
     }
 
-    public function testItParsesTheInquiryRequestInformationCorrectly(): void
+    public function testItParsesTheInquiryRequestInformationCorrectly()
     {
         $data = $this->basicRequestData([
             'payer' => [
@@ -187,7 +187,7 @@ class ParsingTest extends BaseTestCase
         ], $inquiryRequest->asRequestHeaders(), 'Parses the inquiry headers correctly');
     }
 
-    public function testItParsesAShortRequest(): void
+    public function testItParsesAShortRequest()
     {
         $data = $this->basicRequestData();
 
@@ -234,7 +234,7 @@ class ParsingTest extends BaseTestCase
         ], $inquiryRequest->asRequestHeaders(), 'Parses the inquiry headers correctly');
     }
 
-    public function testItParsesCorrectlyAnotherAmounts(): void
+    public function testItParsesCorrectlyAnotherAmounts()
     {
         $data = $this->basicRequestData(['payment' => [
             'amount' => [

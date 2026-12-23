@@ -96,7 +96,7 @@ class RisInquiryTest extends BaseTestCase
     /**
      * @throws GuzzleException
      */
-    public function test_it_handles_a_basic_error(): void
+    public function test_it_handles_a_basic_error()
     {
         $this->expectException(KountServiceException::class);
         $this->expectExceptionMessage('501');

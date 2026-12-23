@@ -18,12 +18,12 @@ class BaseTestCase extends TestCase
         ], $overrides));
     }
 
-    public function serialize($data): string
+    public function serialize($data)
     {
         return base64_encode(serialize($data));
     }
 
-    public function unserialize($coded): mixed
+    public function unserialize($coded)
     {
         return unserialize(base64_decode($coded));
     }
