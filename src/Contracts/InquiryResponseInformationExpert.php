@@ -6,8 +6,11 @@ use PlacetoPay\Kount\Messages\InquiryResponse;
 
 abstract class InquiryResponseInformationExpert
 {
-    public function __construct(private InquiryResponse $parent)
+    private InquiryResponse $parent;
+
+    public function __construct(InquiryResponse $parent)
     {
+        $this->parent = $parent;
     }
 
     protected function data($key = null, $default = null): ?string
