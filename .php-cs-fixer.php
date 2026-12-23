@@ -122,10 +122,10 @@ $rules = [
 ];
 
 $finder = Finder::create()
-    ->notPath('bootstrap')
-    ->notPath('storage')
-    ->notPath('packages')
-    ->notPath('vendor')
+    ->exclude('bootstrap')
+    ->exclude('storage')
+    ->exclude('packages')
+    ->exclude('vendor')
     ->in(getcwd())
     ->name('*.php')
     ->notName('*.blade.php')
